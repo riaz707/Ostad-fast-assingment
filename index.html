@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixelab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- <link href="./src/output.css" rel="stylesheet"> -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            background-color: #F8F8F8;
+        }
+
+        .container {
+            max-width: 1200px;
+        }
+    </style>
+</head>
+
+<body class="antialiased ">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-sm py-4">
+        <div class="container mx-auto flex justify-between items-center px-4">
+
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <a href="#"><img src="./images/Logo.png" alt="Pixelab Logo" class="h-8"></a>
+            </div>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-6 text-black">
+                <a href="#home" class="font-bold hover:text-[#FF6600]">Home</a>
+                <a href="#about" class="font-bold hover:text-[#FF6600]">About Us</a>
+                <a href="#services" class="font-bold hover:text-[#FF6600]">Services</a>
+                <a href="#contact" class="font-bold hover:text-[#FF6600]">Contact</a>
+            </nav>
+
+            <!-- Desktop Buttons -->
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#" class="text-gray-800 font-bold px-4 py-1.5 rounded-3xl hover:text-orange-700 transition">Log
+                    In</a>
+                <a href="#"
+                    class="bg-[#FF6600] text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition-colors">Sign
+                    Up</a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button id="menu-btn" class="md:hidden text-gray-600 text-2xl focus:outline-none">
+                &#9776;
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="menu" class="md:hidden hidden px-4 pb-4 space-y-4 bg-white border-t shadow text-center">
+            <a href="#home" class="block text-gray-800 font-semibold hover:text-[#FF6600]">Home</a>
+            <a href="#about" class="block text-gray-800 font-semibold hover:text-[#FF6600]">About Us</a>
+            <a href="#services" class="block text-gray-800 font-semibold hover:text-[#FF6600]">Services</a>
+            <a href="#contact" class="block text-gray-800 font-semibold hover:text-[#FF6600]">Contact</a>
+            <div class="flex gap-2">
+                <a href="#"
+                    class="flex-1 text-center text-gray-800 font-semibold px-4 py-2 border rounded-3xl hover:bg-orange-400">Log
+                    In</a>
+                <a href="#"
+                    class="flex-1 text-center bg-[#FF6600] text-white px-4 py-2 rounded-3xl font-semibold hover:bg-orange-600">Sign
+                    Up</a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="bg-white py-12 md:py-24">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between px-4">
+            <!-- Left content -->
+            <div class="w-full md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900 mb-4">We boost
+                    growth for your startup business</h1>
+                <p class="text-lg text-gray-600 mb-8">Our goal is to help you with the growth of your business so you
+                    can focus on building your business.</p>
+                <div
+                    class="flex flex-col sm:flex-row justify-center md:justify-start items-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#"
+                        class="bg-[#Ff6600] text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:bg-orange-600 ">Get
+                        Started</a>
+                    <a href="#" class=""><img src="./images/LearnMore.png" alt=""></a>
+                </div>
+            </div>
+            <!-- Right image -->
+            <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+                <img src="./images/Group.png" alt="Man looking at his phone with growth stats"
+                    class=" w-full max-w-sm lg:max-w-md">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-[15px] md:text-xl font-normal text-gray-400 mb-8 tracking-[0.3em]">SERVICE</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-12">Our Vision & Our Goal</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1: Graphic Design -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl  duration-300 transform hover:scale-105 transition-transform ease-in-out">
+                    <div
+                        class="w-16 h-16 mx-auto mb-4 bg-gray-100 rounded-full flex items-center justify-center text-3xl text-orange">
+                        <img src="./images/activity.png" alt="nai">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Graphic Design</h3>
+                    <p class="text-gray-600 mb-8">We create stunning visuals that capture your brand's essence and
+                        engage your target audience. Our team is expert in creative designs.</p>
+                    <a href="#"
+                        class="text-white font-semibold hover:underline bg-[#FF6600] px-8 py-4 rounded-3xl hover:bg-orange-600 transition-colors">Learn
+                        More</a>
+                </div>
+
+                <!-- Service 2: Video Editing -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl duration-300 transform hover:scale-105 transition-transform ease-in-out">
+                    <div
+                        class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center text-3xl text-orange">
+                        <img src="./images/video.png" alt="video icon">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Video Editing</h3>
+                    <p class="text-gray-600 mb-8">Transform raw footage into captivating stories that resonate with
+                        viewers and drive conversions. Let our team do the work for you.</p>
+                    <a href="#"
+                        class="text-white font-semibold hover:underline bg-[#FF6600] px-8 py-4 rounded-3xl hover:bg-orange-600 transition-colors">Learn
+                        More</a>
+                </div>
+
+                <!-- Service 3: Digital Marketing -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl duration-300 transform hover:scale-105 transition-transform ease-in-out">
+                    <div
+                        class="w-16 h-16 mx-auto mb-4 bg-gray-100 rounded-full flex items-center justify-center text-3xl text-orange">
+                        <img src="./images/Chart.png" alt="Chart icon">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Digital Marketing</h3>
+                    <p class="text-gray-600 mb-8">Strategize, execute, and analyze powerful digital campaigns that
+                        generate leads and boost your online presence. Our team is expert.</p>
+                    <a href="#"
+                        class="text-white font-semibold hover:underline bg-[#FF6600] px-8 py-4 rounded-3xl hover:bg-orange-600 transition-colors">Learn
+                        More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blocks and Components Section -->
+    <section class="py-16 md:py-24 bg-white ">
+        <div class="container mx-auto flex flex-col md:flex-row items-center px-4 ">
+            <div class="w-full md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+                <h2 class="text-3xl font-bold text-[#1E0E62] mb-2">Many Blocks and Components</h2>
+                <p class="text-gray-700 max-w-md mx-auto md:mx-0">Startup Framework contains components and complex
+                    blocks which can easily be integrated into almost any design.</p>
+                <a href="#" class="inline-block mt-4 text-orange font-semibold hover:underline border-gray-400">
+                    <button
+                        class="rounded-[500px] bg-white px-6 py-2 md:mt-12 border-2 border-gray-400 hover:bg-[#FF6600] hover:text-white">
+                        Explore
+                    </button>
+                </a>
+            </div>
+            <div class="w-full md:w-1/2 flex justify-center">
+                <img src="./images/Photo.png" alt="Client collaboration image" class="rounded-lg shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-white">
+        <div class="w-[75%] xl:w-[65%] mx-auto px-4 text-center">
+            <!-- Heading -->
+            <p class="text-sm md:text-base font-normal text-gray-400 mb-4 tracking-[0.3em]">TESTIMONIALS</p>
+            <h2 class="text-2xl md:text-4xl font-bold text-black mb-12">What Clients say about us</h2>
+
+            <!-- Testimonials Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-2 gap-8">
+
+                <!-- Testimonial 1 -->
+                <div
+                    class="bg-white p-6 md:p-8 rounded-3xl shadow-lg border flex items-start text-left transform hover:scale-105 transition-transform duration-300">
+                    <img src="images/clint1.png" alt="Client photo"
+                        class="w-16 h-16 md:w-20 md:h-20 rounded-full mr-4 md:mr-6">
+                    <div>
+                        <p class="text-black mb-4 text-sm md:text-base leading-relaxed">
+                            Get a fully retina ready site when you build with Startup Framework. Websites look sharper
+                            and more gorgeous on devices with retina display support
+                        </p>
+                        <p class="font-medium text-gray-400 uppercase text-xs md:text-sm tracking-wider">Rayhan Gurran
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div
+                    class="bg-white p-6 md:p-8 rounded-3xl shadow-lg border flex items-start text-left transform hover:scale-105 transition-transform duration-300">
+                    <img src="images/cl.png" alt="Client photo"
+                        class="w-16 h-16 md:w-20 md:h-20 rounded-full mr-4 md:mr-6">
+                    <div>
+                        <p class="text-black mb-4 text-sm md:text-base leading-relaxed">
+                            As a business targeting high net worth individuals, we were looking for a slick, cool and
+                            minimalistic design for our website
+                        </p>
+                        <p class="font-medium text-gray-400 uppercase text-xs md:text-sm tracking-wider">Kayley Frame
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div
+                    class="bg-white p-6 md:p-8 rounded-3xl shadow-lg border flex items-start text-left transform hover:scale-105 transition-transform duration-300">
+                    <img src="images/clint3.png" alt="Client photo"
+                        class="w-16 h-16 md:w-20 md:h-20 rounded-full mr-4 md:mr-6">
+                    <div>
+                        <p class="text-black mb-4 text-sm md:text-base leading-relaxed">
+                            The most important part of the Startup Framework is the samples
+                        </p>
+                        <p class="font-medium text-gray-400 uppercase text-xs md:text-sm tracking-wider">Gene Whitfield
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div
+                    class="bg-white p-6 md:p-8 rounded-3xl shadow-lg border flex items-start text-left transform hover:scale-105 transition-transform duration-300">
+                    <img src="images/clint4.png" alt="Client photo"
+                        class="w-16 h-16 md:w-20 md:h-20 rounded-full mr-4 md:mr-6">
+                    <div>
+                        <p class="text-black mb-4 text-sm md:text-base leading-relaxed">
+                            I've built my website with Startup just in one day, and it was ready-to-go.
+                        </p>
+                        <p class="font-medium text-gray-400 uppercase text-xs md:text-sm tracking-wider">Allan Kim</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-[15px] md:text-xl font-normal text-gray-400 mb-8 tracking-[0.3em]">OUR TEAM</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-12">Meet The Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200 transform hover:scale-105 transition-transform duration-300">
+                    <img src="images/meet1.png" alt="Team member photo"
+                        class="w-36 h-36 rounded-full mx-auto mb-4 mt-5">
+                    <h3 class="text-xl font-bold text-gray-800 pt-5">Alice Johnson</h3>
+                    <p class="text-sm text-gray-400 pt-3 pb-20">UI Designer</p>
+                </div>
+                <!-- Team Member 2 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200 transform hover:scale-105 transition-transform duration-300">
+                    <img src="images/meet2.png" alt="Team member photo"
+                        class="w-36 h-36 rounded-full mx-auto mb-4 mt-5">
+                    <h3 class="text-xl font-bold text-gray-800 pt-5">Vanessa Laird</h3>
+                    <p class="text-sm text-gray-400 pt-3 pb-20">UI Designer</p>
+                </div>
+                <!-- Team Member 3 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200 transform hover:scale-105 transition-transform duration-300">
+                    <img src="images/meet3.png" alt="Team member photo"
+                        class="w-36 h-36 rounded-full mx-auto mb-4 mt-5">
+                    <h3 class="text-xl font-bold text-gray-800 pt-5">Vanessa Laird</h3>
+                    <p class="text-sm text-gray-400 pt-3 pb-20">Client Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-[15px] md:text-xl font-normal text-gray-400 mb-8 tracking-[0.3em]">OUR TEAM</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Subscribe Our Newsletter</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-8">
+                <div class="w-48 h-48">
+                    <img src="images/subcribeFrame.png" alt="Envelope icon" class="w-full h-full object-contain">
+                </div>
+                <div class="w-full max-w-md">
+                    <p class="text-gray-800 max-w-xl mx-auto mb-8">Stay up to date with our latest news and promotions
+                        by subscribing to our newsletter. We promise not to spam you!</p>
+                    <div class="bg-white p-4 rounded-full shadow-md flex items-center">
+                        <input type="email" placeholder="Your E-mail here"
+                            class="flex-grow bg-transparent outline-none px-4">
+                        <button
+                            class="bg-[#FF6600] text-white px-6 py-3 rounded-full font-semibold hover:bg-orange-600 transition-colors">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-white text-black py-12">
+        <div class="container mx-auto px-4 text-center md:text-left">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-4 mb-4 md:mb-0">
+                    <a href="#"><img src="./images/Logo.png" alt="Pixelab Logo" class="h-8"></a>
+                    <p class="text-sm text-[#1E0E62] p-3">&copy; 2024 Epixelab. All rights
+                        reserved.
+                    </p>
+                </div>
+                <nav class="flex flex-wrap justify-center md:justify-end space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="text-[#1E0E62] hover:text-[#FF6600]">Services</a>
+                    <a href="#" class="text-[#1E0E62] hover:text-[#FF6600]">Products</a>
+                    <a href="#" class="text-[#1E0E62] hover:text-[#FF6600]">Terms</a>
+                    <a href="#" class="text-[#1E0E62] hover:text-[#FF6600]">Privacy</a>
+                    <a href="#" class="text-[#1E0E62] hover:text-[#FF6600]">FAQ</a>
+                </nav>
+            </div>
+            <hr class="border-gray-700 mb-8">
+            <p class="text-sm text-gray-400 text-center">Startup Framework contains components and complex blocks which
+                can easily be integrated into almost any design. </p>
+        </div>
+    </footer>
+
+
+
+    <!-- Script -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+
+</html>
